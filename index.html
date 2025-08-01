@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronFit Gym</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="text-gray-800">
+
+    <!-- ✅ Navigation Bar -->
+<header class="bg-gray-900 text-white sticky top-0 z-50 shadow-md">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+    <h1 class="text-2xl font-bold tracking-wide">IronFit</h1>
+    <nav class="hidden md:flex space-x-8 text-lg">
+      <a href="#home" class="hover:text-yellow-400">Home</a>
+      <a href="#about" class="hover:text-yellow-400">About</a>
+      <a href="#services" class="hover:text-yellow-400">Services</a>
+      <a href="#contact" class="hover:text-yellow-400">Contact</a>
+    </nav>
+    <!-- Hamburger Icon -->
+    <div class="md:hidden">
+      <button id="menu-btn" class="text-2xl focus:outline-none">☰</button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2 bg-gray-800">
+    <a href="#home" class="block hover:text-yellow-400">Home</a>
+    <a href="#about" class="block hover:text-yellow-400">About</a>
+    <a href="#services" class="block hover:text-yellow-400">Services</a>
+    <a href="#contact" class="block hover:text-yellow-400">Contact</a>
+  </div>
+</header>
+
+
+  <!-- ✅ Hero Section -->
+  <section id = "home" class="h-screen bg-cover bg-center flex items-center justify-center text-white"
+    style="background-image: url('https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg');">
+    <div class="bg-black bg-opacity-60 p-10 rounded-xl text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Welcome to IronFit Gym</h1>
+      <p class="text-xl">Transform your body. Transform your life.</p>
+    </div>
+  </section>
+
+
+  <!-- ✅ About Section -->
+  <section id = "about" class="py-16 px-6 md:px-20 bg-white">
+    <h2 class="text-3xl font-bold mb-6 text-center">About Us</h2>
+    <p class="max-w-3xl mx-auto text-center text-lg">
+      IronFit Gym is the ultimate destination for strength, fitness, and transformation. Our certified trainers and cutting-edge equipment ensure results-driven training in a supportive environment.
+    </p>
+  </section>
+
+  <!-- ✅ Services Section -->
+  <section id = "services" class="py-16 px-6 md:px-20 bg-gray-100">
+    <h2 class="text-3xl font-bold mb-10 text-center">Our Services</h2>
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <h3 class="text-xl font-semibold mb-2">Personal Training</h3>
+        <p>Customized workout plans tailored to your goals with 1-on-1 coaching.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <h3 class="text-xl font-semibold mb-2">Group Classes</h3>
+        <p>High-energy fitness classes including HIIT, Zumba, Yoga, and more.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <h3 class="text-xl font-semibold mb-2">Nutrition Guidance</h3>
+        <p>Personalized diet plans from certified nutritionists to fuel your fitness journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Contact Section -->
+   <section id="contact" class="py-20 bg-white text-gray-800">
+  <div class="max-w-xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-6">Contact Us</h2>
+    <form action="https://formsubmit.co/patansameer2007@gmail.com" method="POST" class="space-y-4"> 
+      
+      <!-- Hidden to disable spam -->
+      <input type="hidden" name="_captcha" value="false">
+
+      <!-- Name -->
+      <input type="text" name="name" required placeholder="Your Name" class="w-full border px-4 py-2 rounded">
+
+      <!-- Email -->
+      <input type="email" name="email" required placeholder="Your Email" class="w-full border px-4 py-2 rounded">
+
+      <!-- Message -->
+      <textarea name="message" rows="5" required placeholder="Your Message" class="w-full border px-4 py-2 rounded"></textarea>
+
+      <!-- Submit -->
+      <button type="submit" class="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-2 rounded">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+
+
+
+  <!-- ✅ Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p>&copy; 2025 IronFit Gym. All rights reserved.</p>
+  </footer>
+
+  <script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+
+
+</body>
+</html>
+
